@@ -4,7 +4,7 @@
 
 ## Стек
 
-React 19, Vite, Tailwind CSS 4.
+React 19, Vite, Tailwind CSS 4, imask для маски телефона.
 
 ## Запуск
 
@@ -22,9 +22,10 @@ npm run preview  # предпросмотр сборки
 - `src/context/CartContext.jsx` — состояние корзины и общей суммы
 - `src/data/products.js` — данные о роллах
 - `src/components/` — шапка, карточки продуктов, корзина, форма заказа
-- `src/index.css` — подключение Tailwind и кастомные стили
-- `img/` — логотип и фотографии роллов
+- `src/index.css` — подключение Tailwind, локальный шрифт Merriweather и кастомные стили
+- `public/img/` — логотип и фотографии роллов, копируются в сборку как есть
+- `public/fonts/` — Merriweather (кириллица и латиница), подключается локально
 
 ## Деплой
 
-GitHub Pages раздаёт корень ветки `main`.
+GitHub Actions собирает проект при пуше в `main` и публикует `dist/` на GitHub Pages. Для первого запуска в настройках репозитория нужно выбрать Source → GitHub Actions.
