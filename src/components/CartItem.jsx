@@ -32,7 +32,7 @@ const CartItem = ({ product, setCart, cart }) => {
 	};
 
 	return (
-		<div className="pb-4 border-b border-gray-200 mb-4">
+		<div className="pb-4 border-b border-gray-200 mb-4 cart-item-in">
 			<div className="flex">
 				<div className="flex-shrink-0">
 					<img
@@ -42,11 +42,11 @@ const CartItem = ({ product, setCart, cart }) => {
 					/>
 				</div>
 				<div className="ml-4">
-					<div className="font-merriweather font-semibold">{product.title}</div>
+					<h3 className="font-merriweather font-semibold">{product.title}</h3>
 					<div className="text-gray-500 text-sm">
 						{product.itemsInBox} шт. / {product.weight}г.
 					</div>
-					<div className="flex items-center mt-2">
+					<div className="flex items-center mt-2 flex-wrap justify-between gap-x-2 gap-y-2">
 						<div className="flex bg-[#f2ede7] rounded-lg w-24 h-7 overflow-hidden font-merriweather text-base">
 							<button
 								className="w-1/3 hover:bg-[#eb5a1e] hover:text-white transition"
@@ -64,15 +64,15 @@ const CartItem = ({ product, setCart, cart }) => {
 								+
 							</button>
 						</div>
-						<div className="ml-4 flex items-center justify-between w-full">
-							<div className="font-semibold">{product.price} ₽</div>
-							<button
-								onClick={remove}
-								className="text-sm text-red-500 border border-red-300 px-3 py-1 rounded hover:bg-red-500 hover:text-white transition ml-4"
-							>
-								Убрать из корзины
-							</button>
+						<div className="font-semibold whitespace-nowrap">
+							{product.price} ₽
 						</div>
+						<button
+							onClick={remove}
+							className="w-full sm:w-auto text-sm text-red-500 border border-red-300 px-3 py-1.5 rounded hover:bg-red-500 hover:text-white active:bg-red-500 active:text-white transition"
+						>
+							Убрать из корзины
+						</button>
 					</div>
 				</div>
 			</div>
