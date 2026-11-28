@@ -6,6 +6,10 @@
 
 React 19, Vite, Tailwind CSS 4.
 
+## Библиотеки
+
+imask
+
 ## Запуск
 
 ```bash
