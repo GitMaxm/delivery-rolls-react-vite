@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-merriweather: 'Merriweather', serif;
+}
+
+.free {
+	color: #0ea107;
+}
