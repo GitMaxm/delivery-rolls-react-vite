@@ -28,4 +28,4 @@ npm run preview  # предпросмотр сборки
 
 ## Деплой
 
-GitHub Actions собирает проект при пуше в `main` и публикует `dist/` на GitHub Pages. Для первого запуска в настройках репозитория нужно выбрать Source → GitHub Actions.
+Сборка и публикация на GitHub Pages выполняются автоматически через GitHub Actions при пуше в `main`.
