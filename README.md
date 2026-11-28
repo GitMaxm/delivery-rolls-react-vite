@@ -4,7 +4,7 @@
 
 ## Стек
 
-React 19, Vite, Tailwind CSS 4, imask для маски телефона.
+React 19, Vite, Tailwind CSS 4.
 
 ## Запуск
 
